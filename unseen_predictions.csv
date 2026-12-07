@@ -1,0 +1,21 @@
+order_id,prediction,return_probability
+ORD01501,Not Returned,0.4472
+ORD01502,Not Returned,0.2519
+ORD01503,Not Returned,0.4285
+ORD01504,Not Returned,0.3744
+ORD01505,Not Returned,0.3289
+ORD01506,Returned,0.5997
+ORD01507,Returned,0.7099
+ORD01508,Not Returned,0.2599
+ORD01509,Returned,0.6157
+ORD01510,Not Returned,0.1931
+ORD01511,Not Returned,0.2982
+ORD01512,Not Returned,0.0965
+ORD01513,Not Returned,0.0385
+ORD01514,Returned,0.7051
+ORD01515,Returned,0.5461
+ORD01516,Not Returned,0.2203
+ORD01517,Not Returned,0.07
+ORD01518,Not Returned,0.0607
+ORD01519,Not Returned,0.0831
+ORD01520,Not Returned,0.308
